@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pigeons2023</title>
+    <link rel="icon" href="favicon.ico" type="image/png">
+    
+    <!-- 字体与图标 -->
+    <link rel="preconnect" href="https://fonts.googleapis.cn">
+    <link href="https://fonts.googleapis.cn/css2?family=Space+Grotesk:wght@300;400;500;700&family=Syncopate:wght@700&display=swap" rel="stylesheet">
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    
+    <!-- 引入 Lenis 平滑滚动库 -->
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script> 
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <!-- 噪点层 -->
+    <div class="noise-overlay"></div>
+    <!-- 背景流体 -->
+    <div class="bg-layer">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+    </div>
+
+    <!-- 自定义光标 -->
+    <div class="cursor-inner"></div>
+    <div class="cursor-outer"></div>
+
+    <div class="container">
+        <!-- 左侧信息 -->
+        <aside class="sidebar" id="sidebar">
+            <div class="avatar-wrap magnetic-target">
+                <img src="/images/avatar.webp" alt="pigeons2023" class="avatar">
+            </div>
+            
+            <h1 class="brand-name">Pigeons2023</h1>
+            <span class="role-text">DEVELOPER</span>
+
+            <!-- 数据组件 -->
+            <div class="widget-box">
+                <div class="widget-row">
+                    <span>BASED IN</span>
+                    <span style="color:#fff">Shandong, China</span>
+                </div>
+                <div class="widget-row">
+                    <span>LOCAL TIME</span>
+                    <span class="time-display" id="clock">00:00:00</span>
+                </div>
+                <div class="widget-row" style="margin-top: 15px;">
+                    <span>TIME SINCE</span>
+                    <span class="time-display" id="time-since">00:00:00</span>
+                </div>
+                <div class="widget-row" style="margin-top: 15px;">
+                    <div class="equalizer">
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                    </div>
+                    <span style="font-size: 0.7rem; opacity: 0.7;">Spotify / Lo-fi Radio</span>
+                </div>
+            </div>
+
+            <!-- 社交链接 -->
+            <div class="social-list">
+                <a href="https://github.com/pigeons2023" class="social-item magnetic-text">
+                    <span class="social-icon"><iconify-icon icon="mdi:github"></iconify-icon></span>
+                    Github
+                </a>
+                <a href="https://space.bilibili.com/627097633" class="social-item magnetic-text">
+                    <span class="social-icon"><iconify-icon icon="simple-icons:bilibili"></iconify-icon></span>
+                    Bilibili
+                </a>
+                <a href="https://v.douyin.com/glfV1PktZJQ/" class="social-item magnetic-text">
+                    <span class="social-icon"><iconify-icon icon="simple-icons:tiktok"></iconify-icon></span>
+                    抖音
+                </a>
+                <a href="mailto:pigeons2023@hotmail.com" class="social-item magnetic-text">
+                    <span class="social-icon"><iconify-icon icon="mdi:email"></iconify-icon></span>
+                    邮箱
+                </a>
+            </div>
+        </aside>
+
+        <!-- 右侧作品 -->
+        <main class="main-content">
+            <span class="section-label" id="section-label">Selected Works (2026)</span>
+            
+            <div class="gallery-grid">
+                
+                <!-- Card 1 -->
+                <a href="https://blog.pigeons2023.asia" class="art-card magnetic-card">
+                    <div class="card-inner">
+                        <div class="img-wrap">
+                            <img src="/images/Blog.webp" class="card-img" alt="Blog">
+                        </div>
+                        <div class="card-meta">
+                            <div class="meta-left">
+                                <h3>Pigeons2023's Blog</h3>
+                                <span>Content</span>
+                            </div>
+                            <div class="meta-arrow"><iconify-icon icon="mdi:arrow-right"></iconify-icon></div>
+                        </div>
+                    </div>
+                </a>
+
+            </div>
+            
+            <!-- 底部占位，让滚动更舒服 -->
+            <div style="height: 100px;"></div>
+        </main>
+    </div>
+
+    <script src="/js/script.js"></script>
+</body>
+</html>
